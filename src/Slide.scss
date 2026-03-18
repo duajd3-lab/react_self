@@ -1,0 +1,54 @@
+.swiper {
+  height: 100%;
+}
+
+
+/* 이미지 기본 */
+.swiper-slide img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+  
+}
+.img-wrap {
+  position: relative;
+  width: 100%;
+  transition: transform 0.3s ease;
+  transform-origin: center center; 
+}
+
+.swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 기본 (작게) */
+.mySwiper .swiper-slide .img-wrap {
+  transform: scale(0.8);
+  opacity: 0.5;
+}
+
+/* 활성 슬라이드 */
+.mySwiper .swiper-slide-active .img-wrap {
+  transform: scale(1);
+  opacity: 1;
+}
+
+.img-wrap img {
+  width: 100%;
+  display: block;
+}
+
+
+.text{
+    position: absolute;
+    padding: 30px;
+    left: 0; bottom: 0;
+    width: 100%;
+    background-color: rgba(1, 1, 45, 0.8);
+    backdrop-filter: blur(5px); /* 유리 느낌 */
+}
+
+*{box-sizing: border-box;}
